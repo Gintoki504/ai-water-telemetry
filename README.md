@@ -13,6 +13,12 @@ A cosmic-black, Fira Code SVG for your GitHub profile. The card combines a 28-da
    ![AI Water Telemetry](./water-stats.svg)
    ```
 
+## Set your token baseline
+
+In your **profile repository**, open `tokens.json` and change `lifetime_tokens` from `0` to a whole number, for example `1000000`. Use digits only: no commas or quotation marks. Use `0` if you do not want to supply an estimate.
+
+Commit the edit to the default branch. It triggers **Rebuild AI water card**; check the Actions run before looking at the SVG. The number is public in a public profile repository. Do not paste prompts, account exports, or API keys into this file.
+
 ## What updates
 
 | Signal | Source |
